@@ -27,7 +27,7 @@
 AS64 does not replace your game. The original game, your saves and your Workshop mods do not change. You can start
 either game at any time.
 
-**[Install](#install) · [What you get](#what-you-get) · [The launcher](#the-launcher-notes-for-players) ·
+**[Install](#install) · [What you get](#what-you-get) · [Conquest](#conquest) · [The launcher](#the-launcher-notes-for-players) ·
 [Mods](#mods-and-modes) · [The files on the Releases page](#the-files-on-the-releases-page) ·
 [Problems](#when-something-does-not-work) · [Full help and privacy](HELP.md)**
 
@@ -102,7 +102,10 @@ with the SHA-256 under "Checking your download" in the
 
 ### Multiplayer
 
-- **Rejoin after a crash or a disconnect**, at any point of the match.
+- **Rejoin after a crash or a disconnect**, at any point of the match. Choose **Rejoin last match** in the main menu. The
+  host's game saves the match, and all players load it together. You get the same seat and the units that survived.
+  - In an unranked match, the host can accept or refuse a player who wants to return.
+  - In a ranked match, a player can return up to three times. The opponent does not have to agree.
 - **Saved multiplayer matches.** The host's game saves the match automatically every five minutes and keeps the last ten
   saves. The host can change this interval in the lobby. You can load a saved match again for all players.
 - **Matchmaking.** The original game removed this feature. AS64 restores it.
@@ -119,18 +122,67 @@ with the SHA-256 under "Checking your download" in the
 > You cannot play AS64 online with players of the original game. All players in a match need AS64 in the same version.
 > The launcher keeps your version up to date.
 
+### Conquest
+
+**Conquest** is a new mode in version 1.3. You lead one battalion through several linked battles on one front line. The
+units that you lose affect the next battle. Conquest needs a mod with Conquest lists, such as RobZ Realism.
+
+- **Play with friends or alone.** Start Conquest from the multiplayer menu or the single player menu. The AI can take the
+  free seats. For this, the host needs the Airborne DLC.
+- **Units keep their condition** from battle to battle: men, ammunition, weapons, fuel and experience. Between battles,
+  you refill them from your stocks.
+- **Captured equipment.** Enemy vehicles and guns that you hold at the end of a battle join your battalion.
+- **Campaigns.** A campaign has five sectors on one road. Each operation moves the front by one sector and is one year
+  later. Before each new operation, you keep your formation or take a new one.
+- **The host sets the rules**, for example the points to win, the length of the front line and how much comes back after
+  each battle.
+
+How to start: [HELP.md, Conquest](HELP.md#conquest).
+
 ### Gameplay
 
 - **Aiming bugs are fixed.** Units do not point their guns at the ground when the enemy is directly in front of them.
 - **More keys in direct control.** Mouse 4 takes a grenade in hand. Mouse 5 changes to the next weapon. The number keys 1
   to 8 select weapons for infantry and vehicles.
-- **A Reverse order, in Enhanced mode only.** Press **Y**, then click a point. Tanks, guns and soldiers move back to that
-  point and keep their front toward the place they came from.
+- **A key map.** A picture of your keyboard and mouse shows what each key does. You can search for an action, change its key
+  and find keys that do two things.
 - **Many crashes and memory errors are fixed** in all parts of the game.
 - **Fuller battle sound, from version 1.2.31.** Busy battles lose fewer sounds. New profiles can play more sounds at the
   same time.
-- **The editor is also 64-bit.** You can test co-op missions alone with **Solo** in F3. From version 1.2.31, you can
-  change mods in the editor: press **F1**, then **Esc**.
+
+### New orders and controls, in Enhanced mode only
+
+- **Spread.** Select several units. Then right-click and drag to draw a front. Your units take the best places along it:
+  cover, windows, floors of buildings, and places where only the turret of a tank shows. You see the places before you
+  release the button. With **Dig In**, soldiers on open ground build their own cover.
+- **Ferry.** Press **L**, then draw a pickup zone and a drop-off zone. A vehicle or boat carries soldiers and guns between
+  the two zones until you give it another order.
+- **Reverse.** Press **Y**, then click a point. Tanks, guns and soldiers move back to that point and keep their front
+  toward the place they came from.
+- **More than 10 units in one selection.** Set your limit in **Options**, **Game**.
+- **Ammo Lock.** Lock a gun to one type of shell or to a group of shells. A badge shows the loaded round.
+- **Target rules.** Choose which enemies your units fire at by themselves.
+- **Burst mode.** Switch machine guns and automatic cannons between full automatic fire and short bursts. Bursts are more
+  accurate.
+- **Path Mode and convoys.** Choose how vehicles find their way. Vehicles in a convoy drive in a column behind a leader.
+- **Easier item pickup.** The crate button opens a list of the items within 20 m.
+- **Realistic vehicle driving.** Engine power, weight, grip and slope control how vehicles drive. This needs a mod with the
+  data, such as RobZ Realism. The host can turn it off.
+
+### Replays
+
+- **A timeline shows the fights, flags and losses.** You can jump to any time, follow units, and read a match report.
+- **Watch together.** Up to 8 players can watch a replay at the same time over Steam.
+- **Record videos.** Make camera paths with slow motion and record them.
+- **AS64 keeps your last 20 replays** and gives them clear names. You can protect a replay so that it stays.
+
+### Map editor
+
+- **The editor is also 64-bit.** You can test co-op missions alone with **Solo** in F3. To change mods in the editor, press
+  **F1**, then **Esc**.
+- **Work together.** Up to 16 people can edit one map at the same time, over Steam or a local network. They can also test
+  the map together.
+- **Recovery copies.** The editor keeps copies of your work. After a crash, choose **Recover**.
 
 ## The launcher: notes for players
 
@@ -142,6 +194,11 @@ with the SHA-256 under "Checking your download" in the
   this, open **Tools** and switch off **Minimize to tray when closed**.
 - **Open multiplayer matches are in the list on the right.** The list shows the host, the map, the number of players and
   the mods. **Join** starts AS64 and takes you to the match. Steam must be running.
+- **Set up your mods before the game starts.** Choose **Mods...**. Turn mods on or off and change their order. The window
+  tells you why a mod cannot load. **Share list** copies your list as text. Your friend copies the text and presses
+  **Paste list** to turn on the same mods.
+- **Edit a map with a friend.** Type the session code from your friend's editor below the list of matches. Then press
+  **Open editor and join**.
 - **Did your game crash in a match, and is an update available?** Press **Play**. For 30 minutes, the launcher starts the
   same version again so that you can rejoin.
 - **Is a new version worse for you?** Select an older version in the **Version** list. The launcher keeps that version
@@ -198,7 +255,11 @@ AS64 is compatible with the mods you already have. The main menu has a button fo
 | **Classic** | AS64 alone, with existing mods | Mods made for the original game (game version 3.262.1). You do not have to edit the mod |
 | **Enhanced** | AS64 with AS64+, our own optional extras | Newer mods made for AS64+, and mods that have an Enhanced version, such as RobZ Realism |
 
-You cannot use the two kinds of mod together.
+The new orders and controls of version 1.3 are part of Enhanced. Classic plays as before.
+
+**You can use a Classic mod in Enhanced mode.** Select **Use in Enhanced** on the Mods tab or in the launcher. Then read
+and accept the warning. We do not test these mods in Enhanced mode, and some of them do not work fully. You cannot use an
+Enhanced mod in Classic mode.
 
 - **If you enable a mod on the Mods tab**, AS64 changes to the mode that the mod needs. It asks you first, and disables
   the mods that do not fit.
@@ -206,6 +267,7 @@ You cannot use the two kinds of mod together.
 
 The Mods tab and mod errors:
 
+- If a mod in your list is missing, AS64 names it. You can remove it from the list in the same message.
 - The Mods tab shows the mode of each mod. It enables the required mods together with a mod. You can change the load order
   with the arrows.
 - If a broken mod stops AS64 while it loads, AS64 restores your previous mods or starts without mods. It tells you which
@@ -253,6 +315,7 @@ This repository holds only the releases.
 | AS64 does not start, or behaves incorrectly | Choose **Tools**, **Verify AS64 files** |
 | The launcher warns about "Run as administrator" or compatibility mode | AS64 does not need these settings. Follow the steps in the message to switch them off |
 | A friend cannot join you | You both need the same AS64 version and the same mods |
+| "This mode needs the mod RobZ Realism" or "This mod version has no Conquest lists" | Turn on the newest version of RobZ Realism, or another mod with Conquest lists |
 | "Failed to create memory mapped file" | OneDrive holds the files of the game. Choose **Tools**, **Keep game Documents on this PC (OneDrive)**. This item shows only if your Documents folder is in OneDrive |
 | "AS64 requires a CPU with ... support" | The processor is too old for AS64. You can still play the original game: select it in the launcher |
 

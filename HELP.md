@@ -29,10 +29,35 @@ the version you have while the launcher checks.
 **Closing the window**: the launcher continues to run next to the clock. To exit, right-click the icon. To change this
 behavior, choose **Tools**. Then switch off **Minimize to tray when closed**.
 
-**AS64 multiplayer games**: the list on the right shows the matches that are open now. It shows the host, the map, the number
-of players and the mods. **Join** starts AS64 and takes you to the match. You need the same AS64 version and the same mods as
-the host. If a match has a password, join it from the list in the game. Steam must be running. While the launcher asks Steam
-for the list, your friends see you in the game for about one second.
+**AS64 multiplayer games**: the list on the right shows the matches that are open now. It shows the host, the map, the
+number of players and the mods. **Join** starts AS64 and
+takes you to the match. You need the same AS64 version and the same mods as the host. If a match has a password, join it
+from the list in the game. Steam must be running. While the launcher asks Steam for the list, your friends see you in
+the game for about one second.
+
+**Edit a map with a friend**, below that list, takes the session code your friend sees in the editor under **Work together**.
+**Open editor and join** opens the AS64 editor and joins their map; close the game or the editor first if one is open. You both
+need the same AS64 version. If your mods differ, the editor offers to load your friend's. Steam has to run.
+
+**Mods...** opens the list of your mods, from the game's mods folder and from the Steam Workshop.
+
+- A mark in the box turns a mod on. Mods load from the top; when two change the same file, the lower one wins. **Move up**
+  and **Move down** change the order.
+- Mods for the original game play in **Classic** mode, mods for AS64+ in **Enhanced** mode. A list is for one mode. Select a
+  mod to see why it is for that mode; mostly its minimum game version decides.
+- To use a Classic mod in Enhanced mode, select **Use in Enhanced** when the launcher asks about the mode, then read the
+  warning and select **Accept and enable**. Such mods are not tested in Enhanced mode: the game can stop, content can be
+  missing and saved games may not load. In multiplayer each player must accept the warning. If the mod's version changes,
+  accept it again: turn the mod off and on.
+- **State** says why a mod cannot load: a mod it requires is missing, it needs another version, a file is damaged, or Steam
+  has not downloaded it yet.
+- To keep a list, type a name beside **Mod set** and press **Save set**. **Load** turns that list on again.
+- **Share list** copies the list as text. Send it to a friend in any chat; they copy it and press **Paste list**. Mods they do
+  not have are named and stay in the list as "Not installed", with their Workshop page. A mod from your mods folder has none:
+  send it yourself.
+- Nothing changes until you press **Save**, **Play AS64** or **AS64 editor**. Close the game first. AS64, its editor and the
+  original game use one list; the original game takes Enhanced mode and mods it does not know out of it.
+- Mods are added and removed in Steam or in the mods folder: **Steam Workshop** and **Open folder** take you there.
 
 **Steam library**: to start the launcher from Steam, tick **Also add to my Steam library** when you install it. You can also
 choose **Tools**, **Add launcher to Steam library** later. Steam restarts once for this. If you start the launcher from
@@ -45,6 +70,72 @@ and downloads move with it.
 
 The buttons at the bottom open web pages. **A.R.S.E.N.A.L** is the modding kit. Its page has the downloads for Windows, Linux
 and Mac.
+
+## New in version 1.3
+
+The new orders and controls are part of **Enhanced** mode. **Classic** mode plays as before. All players in a multiplayer
+match need the same AS64 version.
+
+### Return to a multiplayer match
+
+1. Start AS64 again. Choose **Rejoin last match** in the main menu or in the Internet menu.
+2. In an unranked match, wait for the host. The host can accept, refuse or ban you. If the host refuses, you can ask again.
+3. The host's game saves the match, and all players load it together. You get the same seat and the units that survived.
+
+In a ranked match, you can return up to three times after a crash or a lost connection. The opponent does not have to
+agree. **Exit** in a multiplayer match asks if you want to give up your place. If you want to return later, do not give it
+up.
+
+### Conquest
+
+You lead one battalion through several linked battles on one front line. This is called an operation. The units that you
+lose affect the next battle.
+
+- **What you need**: a mod with Conquest lists, such as RobZ Realism. For AI players, the host needs the Airborne DLC. The
+  other players do not need it.
+- **With other players**: start Conquest from the multiplayer menu. You can continue a saved operation later.
+- **Alone**: start Conquest from the single player menu. The AI takes all other seats. You do not need Steam to be running.
+  You can continue the same operation later with other players.
+- **Between battles**: refill your units from your stocks of men, ammunition and fuel. After each battle, some men, vehicles
+  and guns come back. The side that is behind gets more men.
+- **In a battle**: you can send living units back and call them again later for half the price. Enemy vehicles and guns that
+  you hold at the end join your battalion.
+- **Campaign**: five sectors on one road. Each operation moves the front by one sector, forward or back, and is one year
+  later. You start in the middle sector or select another one. Before each new operation, you keep your formation or take a
+  new one. With a new one, you can bring 5 of your old units. If you do not choose, you keep your formation.
+- **The host** sets the points to win (10 to 1000, the standard is 100), the length of the front line, the money and how much
+  comes back after each battle.
+
+### Orders and controls in Enhanced mode
+
+| Order | How to use it |
+|---|---|
+| Spread | Select several units. Right-click and drag to draw a front. Turn the mouse wheel to change its depth. Your units go to the places that you see. The host can limit Spread or turn it off. |
+| Ferry | Select a vehicle or boat. Press **L**. Draw the pickup zone, then the drop-off zone. Any other order ends the ferry. |
+| Reverse | Press **Y**. Then click a point. |
+| Larger selections | Choose **Options**, **Game**, **Units in one selection**. |
+| Ammo Lock | Press the button below Path Mode to lock the gun to its loaded round. Right-click the button to change between one shell and a group of shells. |
+| Burst mode | Use the button on the attack page. It switches machine guns and automatic cannons between full automatic fire and short bursts. |
+| Item list | Select one soldier. Press the crate button. The list shows the items within 20 m. Right-click an item to pick it up. |
+
+**The key map** is in the options, in both modes. It shows what each key does. Click the keyboard to change your keys. The
+game keeps your changes when you press **OK**.
+
+### Replays
+
+- The timeline shows the fights, flags and losses. Click it to jump to a time.
+- **Watch with friends**: select a replay in the list, then choose **Watch with friends**. Up to 8 players can watch over
+  Steam. AS64 sends the replay to a friend who does not have it, up to 200 MB.
+- AS64 keeps the last 20 replays. To change this number, choose **Options**, **Game**, **Replays**. A replay that you protect
+  stays.
+- A replay from another AS64 version can play in that version. Start AS64 from the launcher for this.
+
+### Map editor
+
+- **Work together**: open it from the **F1** menu. Invite Steam friends, give them the session code, or host on your local
+  network. Up to 16 people can edit one map. Everyone can save a copy. The save of the host is the save for everyone.
+- **Recovery copies**: the editor keeps three copies of a changed map or mission. After a crash, choose **Recover**. To see
+  the copies or to change the interval, press **Esc** and choose **Autosave & recovery**.
 
 ## Linux, Steam Deck and Mac
 
@@ -94,6 +185,9 @@ processor.
 | "AS64 requires Windows 10 (version 1703) or newer." | Update Windows. The original game still runs. Select it in the launcher. |
 | A new version is worse for you | Select an older version in the **Version** list. Then press **Play**. The launcher keeps that version until you select **Latest**. |
 | A friend cannot join you | You and your friend need the same AS64 version and the same mods. |
+| "This mode needs the mod RobZ Realism" or "This mod version has no Conquest lists" | Turn on the newest version of RobZ Realism, or another mod with Conquest lists. |
+| "The AI cannot take a seat" in Conquest | The host needs the Airborne DLC for AI players. Without it, play against people only, or join a host who has the DLC. |
+| You cannot change mods in the launcher | Close the game and the editor first. If you never started AS64, start it once and close it. |
 | "Failed to create memory mapped file" | OneDrive holds the files of the game. Choose **Tools**, **Keep game Documents on this PC (OneDrive)**. The menu shows this item only if the Documents folder is in OneDrive. |
 | Your antivirus removes the launcher | Download the launcher again from the address above. Tell us on Discord which antivirus you use. |
 
