@@ -150,6 +150,21 @@ How to start: [HELP.md, Conquest](HELP.md#conquest).
 - **Fuller battle sound, from version 1.2.31.** Busy battles lose fewer sounds. New profiles can play more sounds at the
   same time.
 
+### Trenches, in Enhanced mode only
+
+From version 1.3.5, you can dig your own trenches in a match. How to do it: [HELP.md, Trenches](HELP.md#trenches).
+
+- **Trench Engineers** dig them. This is a team of two men for 100 MP, and every army has it.
+- **Any length and shape.** Draw normal or deep trenches as lines on the ground.
+- **Build on them.** Add open or roofed firing positions, pits for mortars and guns, gun ramps, and walls of timber or
+  sandbags.
+- **Fight from them.** Soldiers shoot from the firing positions and windows. You can move guns and machine guns into their
+  pits.
+- **They wear down.** Under fire, trenches collapse, roofs fall in and timber burns. Trench Engineers can repair them. Tanks
+  can cross trenches.
+
+A mod can change the trenches or leave them out.
+
 ### New orders and controls, in Enhanced mode only
 
 - **Spread.** Select several units. Then right-click and drag to draw a front. Your units take the best places along it:

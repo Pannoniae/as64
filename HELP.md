@@ -121,6 +121,23 @@ lose affect the next battle.
 **The key map** is in the options, in both modes. It shows what each key does. Click the keyboard to change your keys. The
 game keeps your changes when you press **OK**.
 
+### Trenches
+
+From version 1.3.5, in Enhanced mode only. A mod can change the trenches or leave them out.
+
+1. Buy **Trench Engineers**: two men for 100 MP, in every army.
+2. Select them and open the page **Use item** (the gears) of the order panel. Press **Dig trench**.
+3. Hold the right mouse button and drag a line. Let go, then turn it with **Q** and **E**. Turn the mouse wheel down for a
+   deep trench, up for a normal one. Left-click to dig.
+4. To build on a trench, select only Trench Engineers and right-click the trench. You can add firing positions, pits for
+   mortars and guns, gun ramps and walls. You can also repair or remove the trench.
+
+- **The work**: up to four men share the work on one trench. They get faster with rank. The site shows its men and the time
+  left, and the minimap marks it.
+- **Supplies**: a trench shovel has six uses. 2 m of trench cost one use, 2 m of deep trench cost two. Walls and roofs need sandbag kits.
+- **Things in the way**: the men clear fences, wire and wrecks. They wait while your own vehicles drive out of the way.
+- **Huts**: the roof and walls keep grenades out. The windows do not.
+
 ### Replays
 
 - The timeline shows the fights, flags and losses. Click it to jump to a time.
