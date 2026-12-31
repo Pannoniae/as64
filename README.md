@@ -280,9 +280,21 @@ The Mods tab and mod errors:
 - Test mode works on every map type.
 - **For modders:** crash reports include a readable call stack. AS64 keeps the log of the previous run next to the new log,
   and also keeps the newest 20 older logs.
-- **For modders:** to mark a mod as an Enhanced mod, set `MinGameVersion` to `3.301` or higher in its `mod.info`. To
+- **For modders:** to mark a mod as an Enhanced mod, set `MinGameVersion` to `3.301` in its `mod.info`. To
   support both modes, keep the normal `mod.info` and add an `as64/` folder. Put a second `mod.info` with that
-  `MinGameVersion` in the `as64/` folder.
+  `MinGameVersion` in the `as64/` folder. Always write `3.301`: every AS64 release has this number. A higher number turns
+  the mod off.
+
+### Guides for mod makers
+
+| Guide | What it is for |
+|---|---|
+| **[Bring a mod to Enhanced (PDF)](docs/enhanced-mod-guide.pdf)** | Step by step, with pictures: the `as64/` folder, the order panel, the feature switches, the lobby defaults, and conflicts with their solutions |
+| [The same guide as a web page](Guides/enhanced-mod-guide.html) | One file with search and links. GitHub shows only its code: press **Download raw file**, then open the file in your browser |
+| **[MODDING.md](Guides/MODDING.md)** | The reference: all new files and keys for mods |
+
+The guides describe version 1.3.5. The parts about the unit card (`unitInfo`, `unit_info.set`) are for the release after it.
+Do not write `unitInfo` in a mod for 1.3.5: the mod then does not load.
 
 ## The files on the Releases page
 
